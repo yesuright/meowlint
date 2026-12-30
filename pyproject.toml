@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meowlint"
+version = "0.1.0"
+description = "A deliberately unnecessary Markdown linter that adds 喵 to clauses and 喵～ to sentences"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "yesuright"}]
+dependencies = []
+keywords = ["markdown", "linter", "cat", "meow", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+]
+
+[project.scripts]
+meowlint = "meowlint.cli:main"
+
+[project.urls]
+Repository = "https://github.com/yesuright/meowlint"
+
+[tool.setuptools.packages.find]
+include = ["meowlint*"]
