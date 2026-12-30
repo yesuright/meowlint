@@ -5,6 +5,8 @@
 A deliberately unnecessary Markdown linter that makes every prose clause and sentence more feline 喵～.
 在逗号前添加 `喵` 喵，在句尾添加 `喵～` 喵，不额外插入任何标点喵～。
 
+[▶ 观看 40 秒宣传片喵～](MeowLint-%E7%8C%AB%E7%8C%AB%E5%AE%A1%E6%A0%B8%E5%91%98%E9%87%8D%E7%BB%98%E7%89%88.mp4)
+
 ## Installation
 
 Requires Python 3.10 or later 喵～.
